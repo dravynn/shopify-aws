@@ -4,6 +4,7 @@
 # import
 from selenium import webdriver
 from bs4 import BeautifulSoup
+import os
 import boto3
 from boto3.dynamodb.conditions import Key, Attr
 from datetime import datetime
