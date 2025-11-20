@@ -12,13 +12,12 @@ from datetime import datetime
 import time
 
 # session
-dynamo_resource = boto3.resource (
-    service_name = "dynamodb", 
-    region_name = "ca-central-1", 
-    aws_access_key_id = os.getenv("AWS_ACC"), 
-    aws_secret_access_key = os.getenv("AWS_SEC")
+dynamodb = boto3.resource(
+    'dynamodb',
+    aws_access_key_id=os.getenv("AWS_ACCESS_KEY_ID"),
+    aws_secret_access_key=os.getenv("AWS_SECRET_ACCESS_KEY"),
+    region_name="us-east-1"
 )
-
 # table
 ushop_tbl = dynamo_resource.Table("ushop_ola")
 print(ushop_tbl.table_status)
